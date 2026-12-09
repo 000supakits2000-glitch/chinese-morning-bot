@@ -1,5 +1,5 @@
 =================================================================
-📅 อัปเดตล่าสุด: วันพุธที่ 09/12/2026 เวลา 06:04 น. (เวลาไทย)
+📅 อัปเดตล่าสุด: วันพุธที่ 09/12/2026 เวลา 12:18 น. (เวลาไทย)
 🎨 โทนสีประจำวัน (กลุ่มไทย): สีเขียวมรกตและทอง (Emerald Green & Gold) | โหมด: เช้า + เย็น (จีนมงคลสดใสอลังการ)
 =================================================================
 
@@ -7,145 +7,140 @@
 ⚠️ กฎกลุ่ม: โพสต์ได้สูงสุดไม่เกิน 5 โพสต์/วัน | ใช้จีนตัวเต็มทั้งหมด
 =================================================================
 
---- 🇨🇳 เช้า ชุดที่ 1 (ดอกเหมยชมพู คทายู่อี่ และถุงโชคลาภสีแดง) ---
-🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 晨光美好 / 富貴吉祥
+--- 🇨🇳 เช้า ชุดที่ 1 (ดอกบัวชมพูและถุงเงินมงคล) ---
+🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 晨光美好 / 財源滾滾
 📝 แคปชั่นโพสต์:
-清晨的第一道暖光，帶來滿滿的福氣與吉祥。願您心想事成，財源廣進，平安喜樂每一刻！🌸✨💰
-🇹🇭 คำแปลไทย: ข้อความบนภาพ: รุ่งอรุณอันงดงาม ร่ำรวยมั่งคั่งเป็นสิริมงคล
-แคปชั่น: แสงอบอุ่นยามเช้าสายแรกนำพาความสุขและความเป็นสิริมงคลเต็มเปี่ยม ขอให้ท่านสมปรารถนาในทุกสิ่ง เงินทองไหลมาเทมา สุขสงบและเบิกบานใจในทุกช่วงเวลา!
+早安！願清晨的第一縷陽光帶給您無限的好運與活力，財源廣進，富貴吉祥每一天！✨💰🌸
+🇹🇭 คำแปลไทย: อรุณสวัสดิ์! ขอให้แสงแรกแห่งรุ่งอรุณนำพาโชคและความมีชีวิตชีวามาสู่คุณ เงินทองไหลมาเทมา ร่ำรวยเป็นสิริมงคลทุกวัน
 🎨 Image Prompt:
-Vibrant and opulent 3D digital art, ultra-vivid saturated colors, dazzling golden sunlight, festive crimson-red and gleaming 3D gold palette, floating golden sparkles and glowing light particles, 8k resolution, vertical 9:16 aspect ratio. Lush overhanging golden Ginkgo branches and vibrant pink cherry blossom branches framing the upper corners, with crimson-red Chinese luck knots and golden tassels hanging gracefully. In the center, an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '晨光美好' and Line 2: '富貴吉祥'. In the foreground, tall gleaming stacks of ancient Chinese gold coins and a radiant golden Ruyi scepter beside a rich red silk treasure pouch with bold gold '發' embroidery and blooming vivid pink plum blossoms. In the background, a magnificent classical Chinese lakeside pavilion and misty mountains at radiant golden sunrise, a bright glowing golden sun rising between peaks with dazzling sunbeams, cascading waterfalls, and shimmering pastel-gold sky.
+Vibrant and opulent 3D digital art, ultra-vivid saturated colors, dazzling golden sunlight, festive crimson-red and gleaming 3D gold palette, floating golden sparkles and glowing light particles, 8k resolution, vertical 9:16 aspect ratio. Top: lush overhanging golden Ginkgo branches and vibrant pink cherry blossom branches framing the upper corners, with crimson-red Chinese luck knots and golden tassels hanging gracefully. Center: an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '晨光美好' and Line 2: '財源滾滾'. Foreground bottom: an opulent crimson-red silk money pouch embroidered with a huge gleaming 3D gold character '發' overflowing with dazzling shiny gold coins, surrounded by blooming vivid pink lotus flowers, emerald lily pads, and tall stacks of gleaming gold coins. Background: a magnificent classical Chinese lakeside pavilion and misty mountains at radiant golden sunrise, a bright glowing golden sun rising between peaks with dazzling sunbeams, cascading waterfalls, and shimmering pastel-gold sky.
 --------------------------------------------------
 
---- 🇨🇳 เช้า ชุดที่ 2 (ดอกโบตั๋นชมพู และชามสมบัติทองคำหยวนเป่า) ---
-🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 花開富貴 / 金玉滿堂
+--- 🇨🇳 เช้า ชุดที่ 2 (ดอกบัวชมพูและหม้อสมบัติทอง) ---
+🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 早安吉祥 / 身體健康
 📝 แคปชั่นโพสต์:
-花開富貴迎新曦，金玉滿堂福自來。祝您笑迎晨風，收穫無盡祥瑞與好運，步步高升！🌺🌟🪙
-🇹🇭 คำแปลไทย: ข้อความบนภาพ: ดอกไม้บานนำพาความมั่งคั่ง ทรัพย์สินเงินทองล้นบ้าน
-แคปชั่น: ดอกไม้มงคลเบ่งบานต้อนรับอรุณรุ่ง ทรัพย์สมบัติเงินทองหลั่งไหลเข้ามา ขอให้ท่านยิ้มรับสายลมยามเช้า พบพานแต่ความโชคดีและความเป็นสิริมงคลไม่รู้จบ เจริญก้าวหน้ายิ่งขึ้นไป!
+祝您早安平安！福氣滿盈，身體健康，萬事如意，天天笑口常開！🌸🏮🍀
+🇹🇭 คำแปลไทย: ขอให้อรุณสวัสดิ์และมีความสุข! เต็มเปี่ยมด้วยพรสุขภาพแข็งแรง ทุกสิ่งราบรื่น ยิ้มแย้มแจ่มใสทุกวัน
 🎨 Image Prompt:
-Vibrant and opulent 3D digital art, ultra-vivid saturated colors, dazzling golden sunlight, festive crimson-red and gleaming 3D gold palette, floating golden sparkles and glowing light particles, 8k resolution, vertical 9:16 aspect ratio. Lush overhanging golden Ginkgo branches and vibrant pink cherry blossom branches framing the upper corners, with crimson-red Chinese luck knots and golden tassels hanging gracefully. In the center, an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '花開富貴' and Line 2: '金玉滿堂'. In the foreground, a magnificent gleaming golden treasure bowl (Yuanbao ingot bowl) overflowing with radiant gold ingots and sparkling ancient gold coins, framed by lush jewel-toned pink Peony flowers and golden light sparkles. In the background, a magnificent classical Chinese lakeside pavilion and misty mountains at radiant golden sunrise, a bright glowing golden sun rising between peaks with dazzling sunbeams, cascading waterfalls, and shimmering pastel-gold sky.
+Vibrant and opulent 3D digital art, ultra-vivid saturated colors, dazzling golden sunlight, festive crimson-red and gleaming 3D gold palette, floating golden sparkles and glowing light particles, 8k resolution, vertical 9:16 aspect ratio. Top: radiant golden Ginkgo leaves and blooming pink peach blossom branches stretching across the top frame, adorned with ornate red-and-gold Chinese auspicious knots and glowing golden lanterns. Center: an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '早安吉祥' and Line 2: '身體健康'. Foreground bottom: an ornate golden cornucopia treasure pot brimming with dazzling gold coins and golden ingots, surrounded by luminous pink lotus flowers, golden lotus buds, and sparkling golden dust. Background: a magnificent classical Chinese lakeside pavilion and misty mountains at radiant golden sunrise, a bright glowing golden sun rising between peaks with dazzling sunbeams, cascading waterfalls, and shimmering pastel-gold sky.
 --------------------------------------------------
 
---- 🇨🇳 เช้า ชุดที่ 3 (ดอกบัวชมพู ถุงเงินทองคำอักษรฟา และเหรียญทอง) ---
-🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 早安吉祥 / 財源滾滾
+--- 🇨🇳 เช้า ชุดที่ 3 (ดอกบัวชมพูและถุงทองคำ) ---
+🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 吉祥如意 / 歲歲平安
 📝 แคปชั่นโพสต์:
-早安吉祥，好運常伴。願清荷芬芳送清爽，滿袋黃金添福祿，生活美滿，財氣亨通！🪷☀️🧧
-🇹🇭 คำแปลไทย: ข้อความบนภาพ: อรุณสวัสดิ์เป็นสิริมงคล ทรัพย์สินเงินทองไหลมาเทมา
-แคปชั่น: อรุณสวัสดิ์มิ่งมงคล ขอให้ความโชคดีอยู่เคียงข้างเสมอ ดอกบัวส่งกลิ่นหอมมอบความสดชื่น ถุงทองคำพอกพูนโชคลาภวาสนา ชีวิตราบรื่นเปี่ยมสุข ค้าขายร่ำรวย!
+早安！願福氣常伴左右，歲歲平安，金玉滿堂，好運連連不斷！✨🌸💰
+🇹🇭 คำแปลไทย: อรุณสวัสดิ์! ขอความมงคลอยู่เคียงข้าง ปลอดภัยในทุกปี ทองเต็มบ้าน โชคดีต่อเนื่องไม่ขาดสาย
 🎨 Image Prompt:
-Vibrant and opulent 3D digital art, ultra-vivid saturated colors, dazzling golden sunlight, festive crimson-red and gleaming 3D gold palette, floating golden sparkles and glowing light particles, 8k resolution, vertical 9:16 aspect ratio. Brilliant golden maple and Ginkgo branches paired with vibrant pink plum blossoms at the top corners, with traditional red Chinese silk knots and gleaming gold tassels dangling down. In the center, an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '早安吉祥' and Line 2: '財源滾滾'. In the foreground, an opulent crimson-red silk money pouch embroidered with a huge gleaming 3D gold character '發' overflowing with dazzling shiny gold coins, surrounded by blooming vivid pink lotus flowers, emerald lily pads, and tall stacks of gleaming gold coins. In the background, a grand ornate Chinese pavilion overlooking tranquil water at brilliant dawn, radiant golden sunbeams bursting through sunlit clouds, blooming pink blossoms along the shore, and sparkling golden light dust.
+Vibrant and opulent 3D digital art, ultra-vivid saturated colors, dazzling golden sunlight, festive crimson-red and gleaming 3D gold palette, floating golden sparkles and glowing light particles, 8k resolution, vertical 9:16 aspect ratio. Top: brilliant golden maple and Ginkgo branches paired with vibrant pink plum blossoms at the top corners, with traditional red Chinese silk knots and gleaming gold tassels dangling down. Center: an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '吉祥如意' and Line 2: '歲歲平安'. Foreground bottom: a lavish red-and-gold brocade fortune bag tied with thick golden silk tassels overflowing with brilliant gold coins, nestled among vibrant glowing pink lotus blossoms and shimmering golden ripples. Background: a grand ornate Chinese pavilion overlooking tranquil water at brilliant dawn, radiant golden sunbeams bursting through sunlit clouds, blooming pink blossoms along the shore, and sparkling golden light dust.
 --------------------------------------------------
 
---- 🇨🇳 เช้า ชุดที่ 4 (ดอกบัวชมพูเรืองรอง และโถหม้อสมบัติทองคำ) ---
-🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 萬事亨通 / 福壽安康
+--- 🇨🇳 เช้า ชุดที่ 4 (คทายูอี้และเหรียญทอง) ---
+🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 花開富貴 / 笑口常開
 📝 แคปชั่นโพสต์:
-旭日東昇照千祥，紫氣東來納百福。願您事事順遂如意，日子紅火，平安健康相隨！🪷💖✨
-🇹🇭 คำแปลไทย: ข้อความบนภาพ: ทุกสิ่งราบรื่นไร้อุปสรรค ร่างกายแข็งแรงอายุยืนยาว
-แคปชั่น: ตะวันรุ่งฉายแสงส่องความเป็นสิริมงคล ไอพลังมงคลนำพาวาสนา ขอให้ท่านราบรื่นสมหวังในทุกการงาน ชีวิตรุ่งโรจน์สดใส แข็งแรงและปลอดภัยเสมอ!
+吉祥早安！願您如意順心，富貴花開， happiness and wealth come your way, 笑口常開！🌸💖😊
+🇹🇭 คำแปลไทย: สวัสดีตอนเช้าอันเป็นมงคล! ขอให้สมปรารถนา ร่ำรวยมั่งคั่ง ดั่งดอกไม้ผลิบาน มีความสุขและยิ้มได้เสมอ
 🎨 Image Prompt:
-Vibrant and opulent 3D digital art, ultra-vivid saturated colors, dazzling golden sunlight, festive crimson-red and gleaming 3D gold palette, floating golden sparkles and glowing light particles, 8k resolution, vertical 9:16 aspect ratio. Lush overhanging golden Ginkgo branches and vibrant pink cherry blossom branches framing the upper corners, with crimson-red Chinese luck knots and golden tassels hanging gracefully. In the center, an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '萬事亨通' and Line 2: '福壽安康'. In the foreground, an ornate golden cornucopia treasure pot brimming with dazzling gold coins and golden ingots, surrounded by luminous pink lotus flowers, golden lotus buds, and sparkling golden dust. In the background, a magnificent classical Chinese lakeside pavilion and misty mountains at radiant golden sunrise, a bright glowing golden sun rising between peaks with dazzling sunbeams, cascading waterfalls, and shimmering pastel-gold sky.
+Vibrant and opulent 3D digital art, ultra-vivid saturated colors, dazzling golden sunlight, festive crimson-red and gleaming 3D gold palette, floating golden sparkles and glowing light particles, 8k resolution, vertical 9:16 aspect ratio. Top: brilliant golden maple and Ginkgo branches paired with vibrant pink plum blossoms at the top corners, with traditional red Chinese silk knots and gleaming gold tassels dangling down. Center: an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '花開富貴' and Line 2: '笑口常開'. Foreground bottom: tall gleaming stacks of ancient Chinese gold coins and a radiant golden Ruyi scepter beside a rich red silk treasure pouch with bold gold '發' embroidery and blooming vivid pink plum blossoms. Background: a grand ornate Chinese pavilion overlooking tranquil water at brilliant dawn, radiant golden sunbeams bursting through sunlit clouds, blooming pink blossoms along the shore, and sparkling golden light dust.
 --------------------------------------------------
 
---- 🇨🇳 เช้า ชุดที่ 5 (ดอกบัวชมพูสะท้อนผิวน้ำ และถุงโภคทรัพย์ผ้าไหมทอง) ---
-🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 吉星高照 / 歲歲平安
+--- 🇨🇳 เช้า ชุดที่ 5 (ชามหยวนเป่าทองและดอกโบตั๋น) ---
+🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 鴻運當頭 / 金玉滿堂
 📝 แคปชั่นโพสต์:
-滿載福氣的晨曦，為您捎來最美好的祝願。願吉星永遠高照，家和業興，福祿雙全！🌸🕊️💰
-🇹🇭 คำแปลไทย: ข้อความบนภาพ: ดาวมงคลส่องสว่างนำโชค ปลอดภัยสงบสุขตลอดไป
-แคปชั่น: แสงยามเช้าที่เปี่ยมไปด้วยสิริมงคลขอมอบคำอวยพรอันประเสริฐที่สุดแด่ท่าน ขอให้ดวงดาวแห่งโชคลาภส่องสว่าง ครอบครัวอบอุ่น กิจการรุ่งเรือง ลาภยศและความสุขบริบูรณ์!
+早安！新的一天祝您鴻運當頭，富貴盈門，金玉滿堂，事業飛黃騰達！🌟💰🌸
+🇹🇭 คำแปลไทย: อรุณสวัสดิ์! วันใหม่ขอให้โชคลาภพุ่งชน ร่ำรวยเงินทอง ทรัพย์สินเต็มบ้าน หน้าที่การงานรุ่งเรือง
 🎨 Image Prompt:
-Vibrant and opulent 3D digital art, ultra-vivid saturated colors, dazzling golden sunlight, festive crimson-red and gleaming 3D gold palette, floating golden sparkles and glowing light particles, 8k resolution, vertical 9:16 aspect ratio. Lush overhanging golden Ginkgo branches and vibrant pink cherry blossom branches framing the upper corners, with crimson-red Chinese luck knots and golden tassels hanging gracefully. In the center, an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '吉星高照' and Line 2: '歲歲平安'. In the foreground, a lavish red-and-gold brocade fortune bag tied with thick golden silk tassels overflowing with brilliant gold coins, nestled among vibrant glowing pink lotus blossoms and shimmering golden ripples. In the background, a magnificent classical Chinese lakeside pavilion and misty mountains at radiant golden sunrise, a bright glowing golden sun rising between peaks with dazzling sunbeams, cascading waterfalls, and shimmering pastel-gold sky.
+Vibrant and opulent 3D digital art, ultra-vivid saturated colors, dazzling golden sunlight, festive crimson-red and gleaming 3D gold palette, floating golden sparkles and glowing light particles, 8k resolution, vertical 9:16 aspect ratio. Top: lush overhanging golden Ginkgo branches and vibrant pink cherry blossom branches framing the upper corners, with crimson-red Chinese luck knots and golden tassels hanging gracefully. Center: an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '鴻運當頭' and Line 2: '金玉滿堂'. Foreground bottom: a magnificent gleaming golden treasure bowl (Yuanbao ingot bowl) overflowing with radiant gold ingots and sparkling ancient gold coins, framed by lush jewel-toned pink Peony flowers and golden light sparkles. Background: a magnificent classical Chinese lakeside pavilion and misty mountains at radiant golden sunrise, a bright glowing golden sun rising between peaks with dazzling sunbeams, cascading waterfalls, and shimmering pastel-gold sky.
 --------------------------------------------------
 
 
 🇹🇭 [ส่วนที่ 2: กลุ่มไทย ตอนเช้า ภาพสวย ดอกไม้งาม สวัสดีกันทุกวัน - 5 ชุด]
 =================================================================
 
---- 🇹🇭 เช้า ชุดที่ 1 (ดอกบัวหลวง) ---
+--- 🇹🇭 เช้า ชุดที่ 1 (ดอกบัวหลวงสีชมพูขาวสดใส) ---
 ✍️ ข้อความแนะนำสำหรับนำไปพิมพ์แปะบนรูปเอง:
-สวัสดีวันพุธ สดชื่นแจ่มใส การงานราบรื่นตลอดวัน
+สวัสดีวันพุธ สุขสดชื่น ร่ำรวยมั่งคั่ง สมหวังดั่งใจปอง
 📝 แคปชั่นโพสต์:
-สวัสดีเช้าวันพุธค่ะทุกคน ขอให้วันนี้เป็นวันที่มีความสุข สดชื่นเหมือนดอกบัวบานรับอรุณ สุขภาพแข็งแรง ทำมาค้าขึ้น เฮงๆ รวยๆ ตลอดวันนะคะ 🌸🌿
+สวัสดีเช้าวันพุธสดใสค่ะ 💚✨ ขอให้จิตใจผ่องแผ้วเบิกบานดั่งบัวพ้นน้ำ การงานราบรื่น มีโชคลาภเงินทองไหลมาเทมา สุขภาพแข็งแรงตลอดวันนะคะ 🪷🌿
 🎨 Image Prompt (เว้นที่ด้านบนไว้ใส่ข้อความ):
-vibrant jewel-toned pink and white Thai sacred Lotus flowers with sparkling dew drops, tranquil Thai botanical water garden at sunrise, carved stone water fountain, blooming lotus pond with colorful swimming fish, and radiant golden light illuminating an emerald green and gold sky, Hyper-vibrant saturated colors, rich vivid color palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, radiant golden sunrise rays, crystal-clear water reflections, high contrast, 9:16 vertical aspect ratio, clean open bright sky space at the top, no text, no letters, no watermark
+9:16 vertical aspect ratio, vibrant jewel-toned pink and white Thai sacred Lotus flowers with sparkling dew drops blooming gracefully in a crystal-clear pond, surrounded by lush emerald green lotus pads. A tranquil authentic Thai botanical water garden at early sunrise, traditional ornate carved stone water fountain, colorful koi and swimming fish in the shimmering water, bathed in rich emerald green and radiant golden tones. Hyper-vibrant saturated colors, rich vivid color palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, radiant golden sunrise rays illuminating mist, high contrast, clean open bright sky space at the top, no text, no letters, no watermark
 --------------------------------------------------
 
---- 🇹🇭 เช้า ชุดที่ 2 (ดอกกล้วยไม้แวนด้า) ---
+--- 🇹🇭 เช้า ชุดที่ 2 (ดอกราชพฤกษ์สีเหลืองทองอร่าม) ---
 ✍️ ข้อความแนะนำสำหรับนำไปพิมพ์แปะบนรูปเอง:
-สุขสันต์วันพุธ ร่มเย็นเป็นสุข โชคดีมีชัย
+สวัสดีวันพุธ โชคดีมีชัย ทรัพย์สินเพิ่มพูน สุขภาพแข็งแรง
 📝 แคปชั่นโพสต์:
-อรุณสวัสดิ์เช้าวันสีเขียวมรกตและทอง ขอให้ทุกท่านมีความสุขความเจริญ สดชื่นเบิกบานใจดั่งดอกกล้วยไม้สวยๆ พบเจอแต่สิ่งดีๆ ตลอดทั้งวันค่ะ 💜✨
+อรุณสวัสดิ์วันพุธสีเขียวและทอง 🌿💛 ขอให้ชีวิตเจิดจรัสสว่างไสวดั่งดอกคูนสีทอง พบเจอแต่สิ่งดีงาม คนดีๆ เข้ามาในชีวิต มีความสุขกายสบายใจทั้งวันค่ะ ✨🌼
 🎨 Image Prompt (เว้นที่ด้านบนไว้ใส่ข้อความ):
-richly saturated purple, magenta, and blue Thai Vanda Orchids blooming in lush emerald greenery, scenic Thai riverside countryside at dawn, traditional wooden rowboat floating on shimmering golden-blue water, lush vivid green trees, distant gleaming golden temple spire chedi amidst sunlit mist, Hyper-vibrant saturated colors, rich vivid color palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, radiant golden sunrise rays, crystal-clear water reflections, high contrast, 9:16 vertical aspect ratio, clean open bright sky space at the top, no text, no letters, no watermark
+9:16 vertical aspect ratio, cascading brilliant golden-yellow Ratchaphruek (Golden Shower) blossoms glowing in bright morning sunlight, framing a tranquil Thai botanical water garden at sunrise. Rich emerald green foliage, traditional carved Thai stone fountain, water lily pond reflecting emerald and gold hues with colorful swimming fish beneath shimmering ripples, spectacular golden rays piercing through lush tropical canopies. Hyper-vibrant saturated colors, rich vivid color palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, radiant golden sunrise rays, crystal-clear water reflections, high contrast, clean open bright sky space at the top, no text, no letters, no watermark
 --------------------------------------------------
 
---- 🇹🇭 เช้า ชุดที่ 3 (ดอกเฟื่องฟ้าและดอกดาวเรือง) ---
+--- 🇹🇭 เช้า ชุดที่ 3 (ดอกลีลาวดีสีสด) ---
 ✍️ ข้อความแนะนำสำหรับนำไปพิมพ์แปะบนรูปเอง:
-สวัสดีวันพุธ ขอให้เงินทองไหลมาเทมา ร่ำรวยๆ
+สุขสันต์วันพุธ จิตใจเบิกบาน การงานราบรื่น รวยสุขรวยทรัพย์
 📝 แคปชั่นโพสต์:
-สวัสดีเช้าวันพุธ สีทองเรืองรองผ่องใส ขอพรให้กิจการรุ่งเรือง ชีวิตมีแต่ความสดใสราบรื่น สุขภาพร่างกายแข็งแรง ปราศจากโรคภัยไข้เจ็บค่ะ 🌼💛
+สวัสดีวันพุธค่ะ 💚🌸 กลิ่นหอมละมุนของดอกไม้ไทย ขอส่งพลังบวกให้ทุกท่านมีความสุขในทุกวินาที สุขภาพแข็งแรง ปราศจากโรคภัยไข้เจ็บนะคะ 🙏✨
 🎨 Image Prompt (เว้นที่ด้านบนไว้ใส่ข้อความ):
-hyper-vibrant magenta Bougainvillea and brilliant orange-gold Marigold flowers along a wooden garden fence, scenic Thai riverside countryside at dawn, traditional wooden rowboat floating on shimmering golden-blue water, lush vivid green trees, distant gleaming golden temple spire chedi amidst sunlit mist, Hyper-vibrant saturated colors, rich vivid color palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, radiant golden sunrise rays, crystal-clear water reflections, high contrast, 9:16 vertical aspect ratio, clean open bright sky space at the top, no text, no letters, no watermark
+9:16 vertical aspect ratio, lush white, golden-yellow, and bright pink Plumeria (Leelawadee) flowers resting elegantly beside an authentic Thai carved stone basin at dawn. Scenic Thai riverside countryside in emerald green and glistening gold palette, traditional wooden rowboat floating on shimmering golden-blue river, verdant lush green trees, distant gleaming authentic Thai golden temple spire (chedi) glowing through sunlit morning mist. Hyper-vibrant saturated colors, rich vivid color palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, radiant golden sunrise rays, crystal-clear water reflections, high contrast, clean open bright sky space at the top, no text, no letters, no watermark
 --------------------------------------------------
 
---- 🇹🇭 เช้า ชุดที่ 4 (ดอกลีลาวดี) ---
+--- 🇹🇭 เช้า ชุดที่ 4 (ดอกมะลิและดอกจำปา) ---
 ✍️ ข้อความแนะนำสำหรับนำไปพิมพ์แปะบนรูปเอง:
-สวัสดีวันพุธ ขอให้มีแต่ความสุข ร่มเย็นเป็นสุขใจ
+สวัสดีวันพุธ มั่งมีศรีสุข เย็นกายสบายใจ บุญรักษา เทวดาคุ้มครอง
 📝 แคปชั่นโพสต์:
-รับความสุขสดชื่นยามเช้าวันพุธด้วยดอกลีลาวดีแสนสวย ขอให้ทุกท่านพบเจอแต่ความร่มเย็นเป็นสุข ยิ้มรับวันใหม่ด้วยใจเบิกบานนะคะ 🍃🌸
+สวัสดีวันพุธแสนสดใส 🌼🌿 ขออานุภาพแห่งความดีงามและความสดชื่น คุ้มครองให้ท่านและครอบครัวพบเจอแต่ความสุข ความสงบใจ ไร้อุปสรรคทั้งปวงค่ะ 💛✨
 🎨 Image Prompt (เว้นที่ด้านบนไว้ใส่ข้อความ):
-lush white, golden-yellow, and bright pink Plumeria Leelawadee flowers beside a carved stone basin, serene traditional Thai wooden pavilion Sala Thai overlooking a crystal-clear lotus pond in a lush vibrant tropical garden, misty emerald mountains in the distance, and brilliant golden morning sunlight, Hyper-vibrant saturated colors, rich vivid color palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, radiant golden sunrise rays, crystal-clear water reflections, high contrast, 9:16 vertical aspect ratio, clean open bright sky space at the top, no text, no letters, no watermark
+9:16 vertical aspect ratio, delicate fresh white Thai Jasmine garlands and bright orange-gold Champaka flowers arranged in a gleaming authentic Thai silverware bowl in the foreground. Set against a scenic Thai riverside countryside at dawn, emerald green palm groves and foliage, tranquil wooden rowboat floating on glittering water, magnificent distant golden Thai chedi spire reflecting dawn light amidst golden-emerald mist. Hyper-vibrant saturated colors, rich vivid color palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, radiant golden sunrise rays, crystal-clear water reflections, high contrast, clean open bright sky space at the top, no text, no letters, no watermark
 --------------------------------------------------
 
---- 🇹🇭 เช้า ชุดที่ 5 (ดอกมะลิและดอกจำปา) ---
+--- 🇹🇭 เช้า ชุดที่ 5 (ดอกเฟื่องฟ้าและดอกดาวเรืองสีสด) ---
 ✍️ ข้อความแนะนำสำหรับนำไปพิมพ์แปะบนรูปเอง:
-สวัสดีวันพุธ จิตใจแจ่มใส บุญรักษาพระคุ้มครอง
+สวัสดีวันพุธ รวยมหาศาล สดชื่นแจ่มใส สุขภาพกายใจสมบูรณ์
 📝 แคปชั่นโพสต์:
-สวัสดีวันพุธอันแสนสงบและร่มเย็น ขอให้ความหอมของดอกไม้และแสงสีทองยามเช้า นำพาแต่สิ่งมงคล สุขภาพแข็งแรง และความโชคดีมาสู่ทุกคนค่ะ 🙏🌿
+สุขสันต์วันพุธค่ะ 💚🌟 ดาวเรืองเฟื่องฟู เปี่ยมด้วยพลังแห่งความสำเร็จ ขอให้วันนี้เป็นวันที่ดี ราบรื่นทั้งการงานและการเงิน สมหวังทุกประการค่ะ 🌺💰
 🎨 Image Prompt (เว้นที่ด้านบนไว้ใส่ข้อความ):
-delicate white Thai Jasmine garlands and bright orange-gold Champaka flowers in a gleaming silver bowl, peaceful northern Thai Lanna-style wooden garden bridge over a crystal-clear forest stream, lush emerald ferns, brilliant golden sun rays filtering through trees, and vibrant morning glow, Hyper-vibrant saturated colors, rich vivid color palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, radiant golden sunrise rays, crystal-clear water reflections, high contrast, 9:16 vertical aspect ratio, clean open bright sky space at the top, no text, no letters, no watermark
+9:16 vertical aspect ratio, hyper-vibrant magenta Bougainvillea and brilliant orange-gold Marigold flowers overflowing along a rustic wooden garden fence. Set in a peaceful northern Thai Lanna-style landscape with an ornate teak wooden garden bridge arching over a crystal-clear forest stream, dense emerald green ferns and mossy rocks, glorious golden morning sunbeams cutting through lush tropical trees. Hyper-vibrant saturated colors, rich vivid color palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, radiant golden sunrise rays, crystal-clear water reflections, high contrast, clean open bright sky space at the top, no text, no letters, no watermark
 --------------------------------------------------
 
 
 🌅 🇨🇳 [ส่วนที่ 3: กลุ่มจีน สวัสดีตอนเย็น 傍晚好 - 2 ชุด]
 =================================================================
 
---- 🌅 🇨🇳 เย็น ชุดที่ 1 (ดอกบัวชมพูและเก๋งจีนยามเย็น) ---
-🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 傍晚好！ / 吉祥如意
+--- 🌅 🇨🇳 เย็น ชุดที่ 1 (ดอกโบตั๋นชมพูและใบแปะก๊วยทอง (อวยพรยามเย็น)) ---
+🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 傍晚好！ / 歲歲平安
 📝 แคปชั่นโพสต์:
-夕陽無限好，晚霞映照吉祥。願溫馨的晚風帶走一天的疲憊，願您的夜晚平安喜樂，家運興旺，福氣滿滿！✨🌸
-🇹🇭 คำแปลไทย: สวัสดีตอนเย็น! ขอให้เป็นสิริมงคลสมปรารถนา แสงอาทิตย์อัสดงงดงามยามเย็น ขอให้สายลมอันอบอุ่นพัดพาความเหนื่อยล้าตลอดวันไป ขอให้ค่ำคืนนี้ของคุณสงบสุขและมีความสุข ครอบครัวเจริญรุ่งเรือง โชคลาภเต็มเปี่ยม
+夕陽無限好，晚霞映照吉祥滿人間。願您今晚好夢連連，身心安泰，福氣安康。✨🏮
+🇹🇭 คำแปลไทย: สวัสดีตอนเย็น! ขอให้มีความสงบสุขและปลอดภัยในทุกๆ ปี แสงอาทิตย์ยามเย็นงดงาม ท้องฟ้ายามสนธยาสะท้อนความสิริมงคล ขอให้คืนนี้ท่านฝันดี จิตใจสงบสุข ร่างกายแข็งแรงและมีแต่ความสุข
 🎨 Image Prompt (แสงเย็น):
-Vibrant and opulent 3D digital art, ultra-vivid warm sunset colors, dazzling golden-orange and crimson-gold palette, glowing lanterns, floating golden sparkles, 8k resolution, vertical 9:16 aspect ratio. Lush overhanging golden Ginkgo branches and vibrant pink cherry blossom branches framing the upper corners, with crimson-red Chinese luck knots and golden tassels hanging gracefully. In the center, an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '傍晚好！' and Line 2: '吉祥如意'. At the bottom, an ornate golden cornucopia treasure pot brimming with dazzling gold coins and golden ingots, surrounded by luminous pink lotus flowers, golden lotus buds, and sparkling golden dust. The background features a breathtaking classical Chinese lakeside pavilion and misty mountains at brilliant golden sunset, glowing warm orange-pink sky, cascading waterfalls, and shimmering golden light reflections.
+Vibrant and opulent 3D digital art, ultra-vivid warm sunset colors, dazzling golden-orange and crimson-gold palette, glowing lanterns, floating golden sparkles, 8k resolution, vertical 9:16 aspect ratio. At the top, brilliant golden maple and Ginkgo branches paired with vibrant pink plum blossoms at the top corners, with traditional red Chinese silk knots and gleaming gold tassels dangling down. In the center, an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '傍晚好！' and Line 2: '歲歲平安'. At the bottom, a magnificent gleaming golden treasure bowl overflowing with radiant gold ingots and sparkling ancient gold coins, framed by lush jewel-toned pink Peony flowers and golden light sparkles. The background features a breathtaking classical Chinese lakeside pavilion and misty mountains at brilliant golden sunset, glowing warm orange-pink sky, cascading waterfalls, and shimmering golden light reflections.
 --------------------------------------------------
 
---- 🌅 🇨🇳 เย็น ชุดที่ 2 (ดอกเหมยชมพูกับถุงทองหยูอี้) ---
-🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 晚安吉祥 / 財源滾滾
+--- 🌅 🇨🇳 เย็น ชุดที่ 2 (ดอกบัวชมพูและถุงเงินทองคำ (อวยพรยามเย็น)) ---
+🖼️ ข้อความบนป้ายแดง (2 บรรทัด): 晚安吉祥 / 笑口常開
 📝 แคปชั่นโพสต์:
-夜幕低垂，星光閃爍。願晚安的好夢伴隨無邊的福氣，財富如潮水般湧來，幸福安康，笑口常開！💰🌟
-🇹🇭 คำแปลไทย: ยามค่ำคืนมาเยือน แสงดาวระยิบระยับ ขอให้ฝันดีมาพร้อมกับพรที่ไร้ขอบเขต เงินทองไหลมาเทมาดั่งสายน้ำ มีความสุขสุขภาพแข็งแรง ยิ้มแย้มแจ่มใสเสมอ
+夜幕低垂，溫馨相伴。祝願您闔家幸福，笑口常開，財源廣進，福運綿長。💰🌸
+🇹🇭 คำแปลไทย: ราตรีสวัสดิ์และเป็นสิริมงคล ม่านราตรีมาเยือนพร้อมความอบอุ่น ขอให้ครอบครัวท่านมีความสุข รอยยิ้มสดใสอยู่เสมอ ทรัพย์สินไหลมาเทมาและโชคดีตลอดไป
 🎨 Image Prompt (แสงเย็น):
-Vibrant and opulent 3D digital art, ultra-vivid warm sunset colors, dazzling golden-orange and crimson-gold palette, glowing lanterns, floating golden sparkles, 8k resolution, vertical 9:16 aspect ratio. Lush overhanging golden Ginkgo branches and vibrant pink cherry blossom branches framing the upper corners, with crimson-red Chinese luck knots and golden tassels hanging gracefully. In the center, an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '晚安吉祥' and Line 2: '財源滾滾'. At the bottom, tall gleaming stacks of ancient Chinese gold coins and a radiant golden Ruyi scepter beside a rich red silk treasure pouch with bold gold '發' embroidery and blooming vivid pink plum blossoms. The background features a grand traditional Chinese pagoda beside tranquil water at radiant sunset, vivid golden-crimson twilight clouds, lush blossoms, and sparkling golden light particles in the air.
+Vibrant and opulent 3D digital art, ultra-vivid warm sunset colors, dazzling golden-orange and crimson-gold palette, glowing lanterns, floating golden sparkles, 8k resolution, vertical 9:16 aspect ratio. At the top, radiant golden Ginkgo leaves and blooming pink peach blossom branches stretching across the top frame, adorned with ornate red-and-gold Chinese auspicious knots and glowing golden lanterns. In the center, an ornate crimson-red festive banner plaque bordered with gleaming 3D gold cloud motifs and tassels, displaying large bold 3D glossy gold Chinese calligraphy text reading Line 1: '晚安吉祥' and Line 2: '笑口常開'. At the bottom, an opulent crimson-red silk money pouch embroidered with a huge gleaming 3D gold character '發' overflowing with dazzling shiny gold coins, surrounded by blooming vivid pink lotus flowers, emerald lily pads, and tall stacks of gleaming gold coins. The background features a breathtaking classical Chinese lakeside pavilion and misty mountains at brilliant golden sunset, glowing warm orange-pink sky, cascading waterfalls, and shimmering golden light reflections.
 --------------------------------------------------
 
 
 🌅 🇹🇭 [ส่วนที่ 4: กลุ่มไทย สวัสดีตอนเย็น - 2 ชุด]
 =================================================================
 
---- 🌅 🇹🇭 เย็น ชุดที่ 1 (ดอกบัวหลวง) ---
+--- 🌅 🇹🇭 เย็น ชุดที่ 1 (ดอกเฟื่องฟ้าและดอกดาวเรือง) ---
 ✍️ ข้อความแนะนำสำหรับนำไปพิมพ์แปะบนรูปเอง:
-สวัสดีตอนเย็นวันพุธ พักผ่อนให้มีความสุขกายสบายใจนะครับ
+สวัสดีเย็นวันพุธ สุขใจยามพลบค่ำ พักผ่อนกายาให้สบายใจ
 📝 แคปชั่นโพสต์:
-เย็นวันพุธนี้ขอให้ทุกคนมีความสุขมากๆ นะครับ เดินทางกลับบ้านโดยสวัสดิภาพ พักผ่อนเติมพลังให้เต็มที่ในยามเย็นอันอบอุ่นนี้ครับ 🌅🙏
+สวัสดีเย็นวันพุธครับ 🌅 ทำงานเหนื่อยมาทั้งวันแล้ว ขอให้เดินทางกลับบ้านโดยสวัสดิภาพ ทานมื้อเย็นให้อร่อยและพักผ่อนอย่างมีความสุขกับครอบครัวนะครับ 🌺✨
 🎨 Image Prompt (แสงเย็น เว้นที่ด้านบนไว้ใส่ข้อความ):
-vibrant jewel-toned pink and white Thai sacred Lotus flowers with sparkling dew drops, traditional Thai teakwood house Ruen Thai beside a tranquil canal at golden sunset, warm glowing amber light reflecting on calm water, wooden pier, and a breathtaking orange-pink twilight sky, Hyper-vibrant warm sunset colors, rich golden-orange and soft amber twilight palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, peaceful evening glow, calm water reflections, 9:16 vertical aspect ratio, clean open sunset sky space at the top, no text, no letters, no watermark
+Hyper-vibrant warm sunset colors, rich golden-orange and soft amber twilight palette, majestic 9:16 vertical aspect ratio photograph, foreground bursting with hyper-vibrant magenta Bougainvillea clusters and brilliant orange-gold Marigold flowers along a rustic dark teak wooden garden fence, overlooking a serene traditional Thai wooden pavilion (Sala Thai) with curved gables next to a tranquil lotus pond, warm golden hour rays illuminating petals and tropical leaves, glowing amber-violet evening clouds, peaceful evening glow and glassy water reflections, authentic Thai countryside atmosphere, luminous 8k digital painting and photorealistic Thai scenery, clean open sunset sky space at the top, no text, no letters, no watermark
 --------------------------------------------------
 
---- 🌅 🇹🇭 เย็น ชุดที่ 2 (ดอกเฟื่องฟ้าและดอกดาวเรือง) ---
+--- 🌅 🇹🇭 เย็น ชุดที่ 2 (ดอกบัวหลวง) ---
 ✍️ ข้อความแนะนำสำหรับนำไปพิมพ์แปะบนรูปเอง:
-สวัสดีเย็นวันพุธ ขอให้หายเหนื่อยและมีความสุขยามเย็นครับ
+สวัสดีตอนเย็นวันพุธ เดินทางปลอดภัย สุขภาพกายใจเบิกบาน
 📝 แคปชั่นโพสต์:
-ยามเย็นวันพุธแสงสวยๆ แบบนี้ ขออวยพรให้ทุกท่านมีความสุข สุขภาพร่างกายแข็งแรง หายเหนื่อยจากการทำงานตลอดทั้งวันนะครับ 🌸✨
+สวัสดีตอนเย็นวันพุธที่แสนอบอุ่น 🪷🌿 วางความเหนื่อยล้าลงแล้วเติมพลังด้วยความสุขยามเย็น เดินทางกลับบ้านปลอดภัย หลับฝันดีราตรีสวัสดิ์ล่วงหน้านะครับ 🌇💫
 🎨 Image Prompt (แสงเย็น เว้นที่ด้านบนไว้ใส่ข้อความ):
-hyper-vibrant magenta Bougainvillea and brilliant orange-gold Marigold flowers along a wooden garden fence, traditional Thai teakwood house Ruen Thai beside a tranquil canal at golden sunset, warm glowing amber light reflecting on calm water, wooden pier, and a breathtaking orange-pink twilight sky, Hyper-vibrant warm sunset colors, rich golden-orange and soft amber twilight palette, grand and majestic scenery, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, peaceful evening glow, calm water reflections, 9:16 vertical aspect ratio, clean open sunset sky space at the top, no text, no letters, no watermark
+Hyper-vibrant warm sunset colors, rich golden-orange and soft amber twilight palette, majestic 9:16 vertical aspect ratio scenery, foreground filled with exquisite vibrant jewel-toned pink and white Thai sacred Lotus flowers in full bloom with sparkling translucent dew drops on broad green lotus pads, tranquil canal in midground reflecting the radiant sunset, a classic traditional Thai teakwood house (Ruen Thai) on stilts with an old wooden pier beside the water, warm glowing amber light and breathtaking orange-pink twilight clouds, HDR quality, luminous 8k digital painting and photorealistic Thai scenery, peaceful evening glow, calm water reflections, clean open sunset sky space at the top, no text, no letters, no watermark
 --------------------------------------------------
